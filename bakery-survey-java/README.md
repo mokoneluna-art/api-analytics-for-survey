@@ -53,7 +53,6 @@ Run Maven commands from this `bakery-survey-java/` directory.
 Requires a JDK that can compile the `java.version` in `pom.xml` (currently `25`), Maven, and a local PostgreSQL database.
 
 ```bash
-cd bakery-survey-java
 export SPRING_DATASOURCE_URL=jdbc:postgresql://localhost:5432/bakery
 export SPRING_DATASOURCE_USERNAME=postgres
 export SPRING_DATASOURCE_PASSWORD=yourpassword
